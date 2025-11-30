@@ -1,0 +1,10 @@
+let playName = "Mario";
+let currentLives = 3;
+const level1 = 25;
+const level2 = 30;
+const level3 = 45;
+const tongCoins = level1 + level2 + level3;
+const tongTrungbinh = tongCoins / 3;
+console.log("Giá trị trung bình coins của 3 level là", tongTrungbinh);
+const soDu = tongCoins % 3;
+console.log("Số coin dư khi chia cho 3 là ",soDu);
